@@ -1,0 +1,361 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Early-bird pricing ends",
+  "text2": "30 November",
+  "text3": "— save up to 24%",
+  "link2": {
+    "text": "WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "BICC, Dhaka",
+    "href": "/register",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Tickets",
+    "href": "/#tickets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "NEXUS",
+  "text5": "SUMMIT '26 · DHAKA",
+  "link5": {
+    "text": "About",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Speakers",
+    "href": "/#speakers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text6": "Agenda",
+  "text7": "0",
+  "link7": {
+    "text": "Tickets",
+    "href": "/#tickets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Venue",
+    "href": "/#venue",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "Sponsors",
+    "href": "/#sponsors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text8": "Bag",
+  "text9": "0",
+  "link11": {
+    "text": "Register",
+    "href": "/register",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text10": "Programme",
+  "text11": "The programme · 18–19 December 2026",
+  "text12": "Two days. Three tracks.",
+  "text13": "No filler.",
+  "text14": "32 sessions, 12 speakers and enough space between them to have an actual conversation. Star what you want to see, and we will tell you when two good things clash.",
+  "text15": "Export My Agenda",
+  "link13": {
+    "text": "Jump to day 1",
+    "href": "#day-1",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text16": "32",
+  "text17": "Sessions",
+  "text18": "Across two days",
+  "text19": "12",
+  "text20": "Speakers",
+  "text21": "Practitioners only",
+  "text22": "3",
+  "text23": "Tracks",
+  "text24": "AI, product, build",
+  "text25": "2",
+  "text26": "Stages",
+  "text27": "Plus four rooms",
+  "text28": "Day 1",
+  "text29": "Fri 18",
+  "text30": "Day 2",
+  "text31": "Sat 19",
+  "text32": "My Agenda",
+  "text33": "0",
+  "text34": "All times Asia/Dhaka (GMT+6)",
+  "text35": "Search sessions",
+  "text36": "Filter by session type",
+  "text37": "All types",
+  "text38": "Keynotes",
+  "text39": "Talks",
+  "text40": "Panels",
+  "text41": "Workshops",
+  "text42": "Breaks",
+  "text43": "Reset",
+  "text44": "Loading the programme…",
+  "text45": "Nothing matches those filters",
+  "text46": "Try a different track or clear the search. The full programme is still right here.",
+  "text47": "Clear filters",
+  "text48": "My Agenda",
+  "text49": "0",
+  "text50": "Star a session and it waits here — in this browser only, no account needed.",
+  "text51": "Export My Agenda",
+  "text52": "Clear My Agenda",
+  "text53": "How it works",
+  "text54": "Every starred session is saved locally. Exporting creates a standard",
+  "text55": ".ics",
+  "text56": "file that works with Google Calendar, Apple Calendar and Outlook.",
+  "text57": "Clashes are checked automatically when sessions overlap on the same day.",
+  "text58": "Need a hand?",
+  "text59": "A human answers ticket and programme questions on WhatsApp, 9am–9pm.",
+  "link14": {
+    "text": "Ask on WhatsApp",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text60": "Never miss a speaker drop",
+  "text61": "Get the programme and speaker news on WhatsApp.",
+  "text62": "Two or three messages before the summit. No group, no spam, leave whenever you like.",
+  "link15": {
+    "text": "Join the announcement list",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Get tickets",
+    "href": "/#tickets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text63": "One good email, two weeks before.",
+  "text64": "The final agenda, practical notes and the one session we think you should not miss.",
+  "text65": "Email address",
+  "text66": "Subscribe",
+  "text67": "By subscribing you agree to our",
+  "link17": {
+    "text": "privacy policy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "/assets/img/logo-mark-invert.svg",
+    "alt": "",
+    "title": null,
+    "width": 40,
+    "height": 40,
+    "loading": "lazy"
+  },
+  "text68": "NEXUS",
+  "text69": "Summit '26 · Dhaka",
+  "text70": "A two-day working summit for the people building South Asia's next decade of technology. Independent, practitioner-led, and deliberately small enough to have a real conversation.",
+  "text71": "Event",
+  "link18": {
+    "text": "Speakers",
+    "href": "/#speakers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Agenda",
+    "href": "/agenda",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Tickets",
+    "href": "/#tickets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Venue & travel",
+    "href": "/#venue",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Past editions",
+    "href": "/#editions",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text72": "Partners",
+  "link23": {
+    "text": "Become a sponsor",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Speak at the summit",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Media partner",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Host a meetup",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text73": "Help",
+  "link27": {
+    "text": "Refund & transfer",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Code of conduct",
+    "href": "/policy#conduct",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Booking policy",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text74": "Contact",
+  "text75": "WhatsApp",
+  "text76": "+880 1817 807594",
+  "text77": "Phone",
+  "text78": "+880 1817 807594",
+  "text79": "Email",
+  "text80": "hello@nexussummit.com",
+  "text81": "Address",
+  "text82": "BICC, Agargaon, Dhaka 1207",
+  "text83": "Hours",
+  "text84": "Sat–Thu, 09:00–21:00",
+  "text85": "How it works",
+  "text86": "01",
+  "text87": "Pick a pass, add it to your bag, and enter one attendee form per person.",
+  "text88": "02",
+  "text89": "Send the total by bKash, Nagad, Rocket or bank, then paste your TrxID.",
+  "text90": "03",
+  "text91": "We verify it on WhatsApp — usually within 24 hours — and send your pass.",
+  "text92": "2026",
+  "text93": "Nexus Events Ltd. All rights reserved.",
+  "link32": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Booking",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text94": "bKash",
+  "text95": "Nagad",
+  "text96": "Rocket",
+  "text97": "Bank transfer",
+  "text98": "Manual verification",
+  "link36": {
+    "text": "Get tickets",
+    "href": "/#tickets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text99": "Export"
+}

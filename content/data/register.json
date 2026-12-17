@@ -1,0 +1,433 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Early-bird pricing ends",
+  "text2": "30 November",
+  "text3": "— save up to 24%",
+  "link2": {
+    "text": "Need help?",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Programme",
+    "href": "/agenda",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Tickets",
+    "href": "/#tickets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "NEXUS",
+  "text5": "SUMMIT '26 · DHAKA",
+  "link5": {
+    "text": "About",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Speakers",
+    "href": "/#speakers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text6": "Agenda",
+  "text7": "0",
+  "link7": {
+    "text": "Tickets",
+    "href": "/#tickets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Venue",
+    "href": "/#venue",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "Sponsors",
+    "href": "/#sponsors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text8": "Bag",
+  "text9": "0",
+  "link11": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text10": "Register",
+  "text11": "Registration · 18–19 December 2026",
+  "text12": "Save your",
+  "text13": "seat.",
+  "text14": "Three short steps, one WhatsApp message. We verify every payment by hand — no card details are ever collected.",
+  "text15": "Your bag is empty",
+  "text16": "Pick a pass first, then come back here to add the people who are attending.",
+  "link12": {
+    "text": "Browse tickets",
+    "href": "/#tickets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text17": "1",
+  "text18": "Tickets",
+  "text19": "2",
+  "text20": "Attendees",
+  "text21": "3",
+  "text22": "Payment",
+  "text23": "4",
+  "text24": "Pass",
+  "text25": "Step 1",
+  "text26": "Your tickets",
+  "link13": {
+    "text": "Add another",
+    "href": "/#tickets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text27": "Total",
+  "text28": "৳0",
+  "text29": "Ticket prices include VAT and service charge.",
+  "text30": "Step 2",
+  "text31": "Attendee details",
+  "text32": "One form per pass. The first attendee is the lead contact for this booking.",
+  "text33": "Saved on this device",
+  "text34": "Clear saved details",
+  "text35": "Save these details for next time. They stay in this browser only and can be cleared above.",
+  "text36": "Step 3",
+  "text37": "Payment",
+  "text38": "Send the total manually, then paste the transaction ID. We verify by hand, usually within 24 hours.",
+  "text39": "Manual verification",
+  "text40": "Amount to send",
+  "text41": "৳0",
+  "text42": "Use the exact amount and keep the transaction ID. Partial payments cannot be verified.",
+  "text43": "Transaction ID (TrxID)",
+  "text44": "Copy it from your bKash / Nagad / Rocket SMS, or the bank reference.",
+  "text45": "Amount sent",
+  "text46": "Read only. This is the total shown in your summary.",
+  "text47": "We never ask for card numbers, PINs, OTPs or passwords. Only share the transaction ID after you have sent money from your own account.",
+  "text48": "I agree to the",
+  "link14": {
+    "text": "terms of registration",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text49": "and the",
+  "link15": {
+    "text": "privacy policy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text50": ", and I understand my seats are held pending manual payment verification.",
+  "text51": "Send registration on WhatsApp",
+  "text52": "Nothing is charged or published here. Your registration is only confirmed after we reply on WhatsApp. Read the",
+  "link16": {
+    "text": "terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text53": "and",
+  "link17": {
+    "text": "privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text54": "tabs.",
+  "text55": "Registration sent",
+  "text56": "You are almost in.",
+  "text57": "If WhatsApp did not open, use the button below. Press send on the prepared message and our team will verify your payment. Your seats are held for 24 hours.",
+  "text58": "Your reference ID",
+  "text59": "NX-000000-XXXX",
+  "text60": "Copy",
+  "link18": {
+    "text": "Open WhatsApp again",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text61": "Print passes",
+  "link19": {
+    "text": "Continue",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text62": "Status:",
+  "text63": "Pending verification",
+  "text64": ". Keep this reference ID — it identifies your booking in every message.",
+  "text65": "Your passes",
+  "text66": "One pass per attendee. Print at A4; each pass starts on a new page.",
+  "text67": "Print all",
+  "text68": "Order summary",
+  "text69": "Total to send",
+  "text70": "৳0",
+  "text71": "Includes VAT and service charge.",
+  "text72": "Registration is confirmed manually on WhatsApp. Nothing is charged on this page.",
+  "link20": {
+    "text": "Ask a question",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text73": "What happens next",
+  "text74": "1. You send the registration on WhatsApp.",
+  "text75": "2. We check the TrxID and match the amount.",
+  "text76": "3. You receive a confirmation and your pass within 24 hours.",
+  "text77": "Need an invoice?",
+  "text78": "Message us with your company name, BIN and the reference ID. We issue a PDF invoice after verification.",
+  "link21": {
+    "text": "Request an invoice",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text79": "Refunds & transfers",
+  "text80": "Full refund until 30 days before the event, 50% until 7 days, transfers free until 48 hours.",
+  "link22": {
+    "text": "Read the policy",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text81": "Never miss a speaker drop",
+  "text82": "Get the programme and speaker news on WhatsApp.",
+  "text83": "Two or three messages before the summit. No group, no spam, leave whenever you like.",
+  "link23": {
+    "text": "Join the announcement list",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Browse the agenda",
+    "href": "/agenda",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text84": "One good email, two weeks before.",
+  "text85": "The final agenda, practical notes and the one session we think you should not miss.",
+  "text86": "Email address",
+  "text87": "Subscribe",
+  "text88": "By subscribing you agree to our",
+  "link25": {
+    "text": "privacy policy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "/assets/img/logo-mark-invert.svg",
+    "alt": "",
+    "title": null,
+    "width": 40,
+    "height": 40,
+    "loading": "lazy"
+  },
+  "text89": "NEXUS",
+  "text90": "Summit '26 · Dhaka",
+  "text91": "A two-day working summit for the people building South Asia's next decade of technology. Independent, practitioner-led, and deliberately small enough to have a real conversation.",
+  "text92": "Event",
+  "link26": {
+    "text": "Speakers",
+    "href": "/#speakers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Agenda",
+    "href": "/agenda",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Tickets",
+    "href": "/#tickets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Venue & travel",
+    "href": "/#venue",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Past editions",
+    "href": "/#editions",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text93": "Partners",
+  "link31": {
+    "text": "Become a sponsor",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Speak at the summit",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Media partner",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Host a meetup",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text94": "Help",
+  "link35": {
+    "text": "Refund & transfer",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "Code of conduct",
+    "href": "/policy#conduct",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link37": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link38": {
+    "text": "Booking policy",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link39": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text95": "Contact",
+  "text96": "WhatsApp",
+  "text97": "+880 1817 807594",
+  "text98": "Phone",
+  "text99": "+880 1817 807594",
+  "text100": "Email",
+  "text101": "hello@nexussummit.com",
+  "text102": "Address",
+  "text103": "BICC, Agargaon, Dhaka 1207",
+  "text104": "Hours",
+  "text105": "Sat–Thu, 09:00–21:00",
+  "text106": "How it works",
+  "text107": "01",
+  "text108": "Pick a pass, add it to your bag, and enter one attendee form per person.",
+  "text109": "02",
+  "text110": "Send the total by bKash, Nagad, Rocket or bank, then paste your TrxID.",
+  "text111": "03",
+  "text112": "We verify it on WhatsApp — usually within 24 hours — and send your pass.",
+  "text113": "2026",
+  "text114": "Nexus Events Ltd. All rights reserved.",
+  "link40": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link41": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link42": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link43": {
+    "text": "Booking",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text115": "bKash",
+  "text116": "Nagad",
+  "text117": "Rocket",
+  "text118": "Bank transfer",
+  "text119": "Manual verification",
+  "text120": "Total",
+  "text121": "৳0",
+  "text122": "Send registration"
+}

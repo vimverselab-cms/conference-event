@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Attendee avatar unavailable">
+  <defs>
+    <linearGradient id="nx-av-bg" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4C1D95"/>
+      <stop offset="1" stop-color="#0F0F1D"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#nx-av-bg)"/>
+  <circle cx="100" cy="78" r="34" fill="#F7F5FF" fill-opacity="0.55"/>
+  <path d="M40 178c8-32 32-50 60-50s52 18 60 50z" fill="#F7F5FF" fill-opacity="0.55"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" role="img" aria-label="Nexus Summit">
+  <defs>
+    <linearGradient id="nx-mark-g" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6"/>
+      <stop offset="0.6" stop-color="#6D28D9"/>
+      <stop offset="1" stop-color="#3B0F86"/>
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="11" fill="url(#nx-mark-g)"/>
+  <path d="M20 6.5l3.1 9.4L32.5 19l-9.4 3.1L20 31.5l-3.1-9.4L7.5 19l9.4-3.1z" fill="#fff"/>
+  <circle cx="30" cy="9.5" r="3" fill="#FF6B6B"/>
+</svg>

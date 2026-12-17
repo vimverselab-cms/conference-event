@@ -1,0 +1,46 @@
+{
+  "text": "",
+  "columns": [
+    {
+      "title": "Pages",
+      "links": [
+        {
+          "text": "Agenda",
+          "href": "/agenda",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Home",
+          "href": "/",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Policy",
+          "href": "/policy",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Register",
+          "href": "/register",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Speaker",
+          "href": "/speaker",
+          "target": null,
+          "rel": null,
+          "title": null
+        }
+      ]
+    }
+  ],
+  "copyright": "© Nexus Summit 2026"
+}

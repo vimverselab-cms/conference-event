@@ -1,0 +1,48 @@
+{
+  "title": "Agenda — Nexus Summit 2026 | 32 sessions across three tracks",
+  "description": "Browse the full Nexus Summit 2026 programme: two days, three tracks and 32 sessions on AI, product design and scaling. Star sessions, check clashes and export your agenda.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1200&h=630&q=80",
+  "imageAlt": null,
+  "og": {
+    "title": "Agenda — Nexus Summit 2026",
+    "description": "Two days, three tracks and 32 sessions. Build My Agenda, check clashes and export to your calendar.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Nexus Summit 2026 — Programme",
+    "startDate": "2026-12-18T09:15:00+06:00",
+    "endDate": "2026-12-19T17:30:00+06:00",
+    "url": "https://nexussummit.com/agenda.html",
+    "location": {
+      "@type": "Place",
+      "name": "Bangabandhu International Conference Center",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dhaka",
+        "addressCountry": "BD"
+      }
+    },
+    "description": "The full two-day Nexus Summit 2026 programme across AI & Data, Product & Design, and Build & Scale.",
+    "organizer": {
+      "@type": "Organization",
+      "name": "Nexus Events Ltd.",
+      "url": "https://nexussummit.com/"
+    }
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F6F4EF\" id=\"theme-color\">"
+  ]
+}

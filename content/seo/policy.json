@@ -1,0 +1,37 @@
+{
+  "title": "Policies — Nexus Summit 2026 | Privacy, terms, refunds and booking",
+  "description": "Nexus Summit 2026 policies: privacy, registration terms, refunds and transfers, manual booking and delivery, and the code of conduct.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1200&h=630&q=80",
+  "imageAlt": null,
+  "og": {
+    "title": "Policies — Nexus Summit 2026",
+    "description": "Privacy, terms, refunds, booking and code of conduct for Nexus Summit 2026.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Policies — Nexus Summit 2026",
+    "url": "https://nexussummit.com/policy.html",
+    "description": "Privacy, registration terms, refunds and transfers, booking and code of conduct for Nexus Summit 2026.",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Nexus Summit",
+      "url": "https://nexussummit.com/"
+    }
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F6F4EF\" id=\"theme-color\">"
+  ]
+}

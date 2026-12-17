@@ -1,0 +1,84 @@
+{
+  "title": "Register — Nexus Summit 2026 | Tickets, payment and passes",
+  "description": "Register for Nexus Summit 2026 in Dhaka. Choose your passes, add one attendee form per person, pay by bKash, Nagad, Rocket or bank transfer and confirm on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1200&h=630&q=80",
+  "imageAlt": null,
+  "og": {
+    "title": "Register — Nexus Summit 2026",
+    "description": "18–19 December 2026 · BICC, Dhaka. Secure your pass, pay manually and confirm on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Nexus Summit 2026",
+    "startDate": "2026-12-18T09:15:00+06:00",
+    "endDate": "2026-12-19T17:30:00+06:00",
+    "url": "https://nexussummit.com/register.html",
+    "location": {
+      "@type": "Place",
+      "name": "Bangabandhu International Conference Center",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dhaka",
+        "addressCountry": "BD"
+      }
+    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Early Bird",
+        "price": "4800",
+        "priceCurrency": "BDT",
+        "availability": "https://schema.org/InStock",
+        "url": "/register"
+      },
+      {
+        "@type": "Offer",
+        "name": "Regular Pass",
+        "price": "6500",
+        "priceCurrency": "BDT",
+        "availability": "https://schema.org/InStock",
+        "url": "/register"
+      },
+      {
+        "@type": "Offer",
+        "name": "VIP Pass",
+        "price": "15000",
+        "priceCurrency": "BDT",
+        "availability": "https://schema.org/InStock",
+        "url": "/register"
+      },
+      {
+        "@type": "Offer",
+        "name": "Student Pass",
+        "price": "2500",
+        "priceCurrency": "BDT",
+        "availability": "https://schema.org/InStock",
+        "url": "/register"
+      },
+      {
+        "@type": "Offer",
+        "name": "Group of 5",
+        "price": "28000",
+        "priceCurrency": "BDT",
+        "availability": "https://schema.org/InStock",
+        "url": "/register"
+      }
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F6F4EF\" id=\"theme-color\">"
+  ]
+}

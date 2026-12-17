@@ -1,0 +1,98 @@
+{
+  "title": "Nexus Summit 2026 — Where South Asia Builds What Comes Next",
+  "description": "Nexus Summit 2026: two days, 12 speakers and three tracks in Dhaka. Join 2,400 builders for keynotes, workshops and honest conversation on AI, product and scale. Tickets on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1200&h=630&q=80",
+  "imageAlt": null,
+  "og": {
+    "title": "Nexus Summit 2026 — Where South Asia Builds What Comes Next",
+    "description": "18–19 December 2026 · BICC, Dhaka. 12 speakers, 3 tracks, 2,400 builders. Secure your pass on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Nexus Summit 2026 — Dhaka",
+    "description": "Two days. Three tracks. One room full of people building what comes next."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Nexus Summit 2026",
+    "description": "A two-day conference for people building technology in South Asia. Keynotes, workshops and honest conversation across AI & Data, Product & Design, and Build & Scale.",
+    "startDate": "2026-12-18T09:15:00+06:00",
+    "endDate": "2026-12-19T17:30:00+06:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "url": "https://nexussummit.com/",
+    "image": [
+      "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1200&h=630&q=80",
+      "https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1200&h=800&q=80"
+    ],
+    "location": {
+      "@type": "Place",
+      "name": "Bangabandhu International Conference Center",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Agargaon, Sher-e-Bangla Nagar",
+        "addressLocality": "Dhaka",
+        "postalCode": "1207",
+        "addressCountry": "BD"
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Nexus Events Ltd.",
+      "url": "https://nexussummit.com/"
+    },
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Early Bird",
+        "price": "4800",
+        "priceCurrency": "BDT",
+        "availability": "https://schema.org/InStock",
+        "url": "/register"
+      },
+      {
+        "@type": "Offer",
+        "name": "Regular Pass",
+        "price": "6500",
+        "priceCurrency": "BDT",
+        "availability": "https://schema.org/InStock",
+        "url": "/register"
+      },
+      {
+        "@type": "Offer",
+        "name": "VIP Pass",
+        "price": "15000",
+        "priceCurrency": "BDT",
+        "availability": "https://schema.org/InStock",
+        "url": "/register"
+      },
+      {
+        "@type": "Offer",
+        "name": "Student Pass",
+        "price": "2500",
+        "priceCurrency": "BDT",
+        "availability": "https://schema.org/InStock",
+        "url": "/register"
+      },
+      {
+        "@type": "Offer",
+        "name": "Group of 5",
+        "price": "28000",
+        "priceCurrency": "BDT",
+        "availability": "https://schema.org/InStock",
+        "url": "/register"
+      }
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F6F4EF\" id=\"theme-color\">"
+  ]
+}

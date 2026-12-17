@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" role="img" aria-label="Speaker portrait unavailable">
+  <defs>
+    <linearGradient id="nx-sp-bg" x1="0" y1="0" x2="600" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B1630"/>
+      <stop offset="0.55" stop-color="#0E0D1B"/>
+      <stop offset="1" stop-color="#07070F"/>
+    </linearGradient>
+    <radialGradient id="nx-sp-glow" cx="0.5" cy="0.3" r="0.62">
+      <stop stop-color="#7C3AED" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#nx-sp-bg)"/>
+  <rect width="600" height="750" fill="url(#nx-sp-glow)"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.05">
+    <path d="M0 150h600M0 300h600M0 450h600M0 600h600"/>
+    <path d="M150 0v750M300 0v750M450 0v750"/>
+  </g>
+  <circle cx="300" cy="300" r="86" fill="#F7F5FF" fill-opacity="0.08"/>
+  <path d="M300 250c-27 0-48 22-48 49s21 49 48 49 48-22 48-49-21-49-48-49zm0 112c-46 0-84 25-96 60h192c-12-35-50-60-96-60z" fill="#F7F5FF" fill-opacity="0.18"/>
+  <path d="M300 90l10 30 30 10-30 10-10 30-10-30-30-10 30-10z" fill="#A78BFA" fill-opacity="0.8"/>
+  <text x="300" y="660" text-anchor="middle" fill="#F7F5FF" fill-opacity="0.5" font-family="Space Grotesk, Arial, sans-serif" font-size="22" letter-spacing="6">NEXUS SUMMIT</text>
+</svg>
